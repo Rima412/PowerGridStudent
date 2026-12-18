@@ -1,0 +1,6 @@
+[MAIN]
+# Les noms de fichiers du projet (Terrain.py, Reseau.py...) ne suivent pas snake_case
+disable=invalid-name,missing-module-docstring,missing-class-docstring,missing-function-docstring,too-few-public-methods,consider-using-f-string
+
+[FORMAT]
+max-line-length=100
